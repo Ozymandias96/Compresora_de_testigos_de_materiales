@@ -1,0 +1,5 @@
+/build/
+/dist/
+/debug/
+/nbproject/private/
+/nbproject/Makefile-local-default.mk
